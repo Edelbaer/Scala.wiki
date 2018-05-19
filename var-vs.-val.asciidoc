@@ -1,0 +1,16 @@
+# var
+A variable can be defined and changed again.
+
+var A: Int = 5
+A = 6 
+
+will result in A = 6
+
+# val
+A value will not change anymore after the value is assigned to it.
+
+var A: Int = 5
+val B = A
+A = 6
+
+will result in B = 5
